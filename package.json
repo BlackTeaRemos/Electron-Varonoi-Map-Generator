@@ -18,9 +18,14 @@
   "keywords": [],
   "author": {
     "name": "Black Tea",
-    "email": "59794561+BlackTeaRemos@users.noreply.github.com"
+    "email": "59794561+BlackTeaRemos@users.noreply.github.com",
+    "url": "https://github.com/BlackTeaRemos"
   },
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BlackTeaRemos/Electron-Varonoi-Map-Generator.git"
+  },
   "devDependencies": {
     "@electron-forge/cli": "^7.10.2",
     "@electron-forge/maker-deb": "^7.10.2",
