@@ -1,0 +1,29 @@
+{
+  "basic": [],
+  "heatmap": [
+    { "id": "heatmap", "params": { "preset": "center" }, "name": "center_heatmap", "enabled": true }
+  ],
+  "polygon": [
+    {
+      "id": "polygonInfluence",
+      "params": {
+        "polygon": [
+          { "x": 200, "y": 200 },
+          { "x": 800, "y": 200 },
+          { "x": 800, "y": 600 },
+          { "x": 200, "y": 600 }
+        ],
+        "kind": "Concentrate",
+        "strength": 2
+      },
+      "name": "polygon_concentration",
+      "enabled": true
+    }
+  ],
+  "complex": [
+    { "id": "heatmap", "params": { "preset": "center" }, "name": "center_heatmap", "enabled": true },
+    { "id": "jitter", "params": { "amount": 3 }, "name": "natural_variation", "enabled": true },
+    { "id": "colorFromFunction", "params": { "preset": "gradient" }, "name": "position_coloring", "enabled": true },
+    { "id": "addMetadata", "params": { "valueType": "distance", "key": "distanceFromCenter" }, "name": "distance_metadata", "enabled": true }
+  ]
+}

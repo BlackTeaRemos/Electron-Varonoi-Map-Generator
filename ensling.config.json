@@ -1,0 +1,17 @@
+{
+  "tsxAllowedPaths": [
+    "src/rendering",
+    "src/renderer.tsx"
+  ],
+  "restrictedImports": [
+    "@rendering/*",
+    "src/rendering/*",
+    "**/rendering/**"
+  ],
+  "pathAliases": {
+    "@processor/*": ["src/processor/*"],
+    "@rendering/*": ["src/rendering/*"],
+    "@types/*": ["src/types/*"],
+    "@shared/*": ["src/*"]
+  }
+}

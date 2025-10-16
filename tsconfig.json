@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "nodenext",
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "noImplicitAny": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "outDir": "dist",
+    "resolveJsonModule": true,
+    "moduleResolution": "nodenext",
+    "jsx": "react",
+    "allowSyntheticDefaultImports": true,
+    "types": [
+      "vite/client",
+      "node",
+      "react"
+    ],
+    "paths": {
+      "@processor/*": ["src/processor/*"],
+      "@rendering/*": ["src/rendering/*"],
+      "@types/*": ["src/types/*"],
+      "@shared/*": ["src/*"],
+      "vite": ["src/types/vite-shim"],
+      "vite/*": ["src/types/*"]
+    }
+  },
+  "include": [
+    "src",
+    "vite.*.config.ts",
+    "forge.env.d.ts"
+  ]
+}
